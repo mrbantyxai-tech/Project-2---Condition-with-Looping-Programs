@@ -145,7 +145,7 @@ for (let i = 1; i <= 100; i++) {
 
 | Console Output | Triangle Pattern (Q18) | FizzBuzz Output (Q20) |
 |---|---|---|
-| ![Console Output](<img width="691" height="594" alt="image" src="https://github.com/user-attachments/assets/8d1d976d-306e-43b0-af20-ced37d0c86c3" />
+| ![Console Output]<img width="633" height="542" alt="Screenshot 2026-07-20 215632" src="https://github.com/user-attachments/assets/ce8a163a-8eec-4e6d-a254-a0af77025582" />
 ) | ![Triangle Pattern](<img width="164" height="137" alt="image" src="https://github.com/user-attachments/assets/e3fc3539-e765-40f5-9fb7-c9963c0eae8c" />
 ) | ![FizzBuzz](<img width="224" height="321" alt="image" src="https://github.com/user-attachments/assets/2bf3e172-6bc7-43c7-8c06-d6d2784538f1" />
 ) |
